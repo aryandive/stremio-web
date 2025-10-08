@@ -3,7 +3,7 @@ const path = require('path');
 const recast = require('recast');
 const babelParser = require('@babel/parser');
 
-const directoryToScan = './src';
+const directoryToScan = './src';  
 
 function toKey(str) {
     return str
